@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+/* Chess dashboard — design tokens */
+:root {
+  --cb-bg: #152922;
+  --cb-bg-elevated: #1a322b;
+  --cb-pattern-fine: rgba(255, 255, 255, 0.04);
+  --cb-text: #e8f2ec;
+  --cb-text-muted: #8fa99a;
+  --cb-border: rgba(255, 255, 255, 0.1);
+  --cb-panel: rgba(120, 185, 145, 0.14);
+  --cb-panel-strong: rgba(120, 185, 145, 0.22);
+  --cb-tab-active: #3d9ae8;
+  --cb-square-light: #ebe3c5;
+  --cb-square-dark: #6d8f52;
+  --cb-board-frame: #d4c9a8;
+  --cb-board-shadow: rgba(0, 0, 0, 0.45);
+  --cb-move-best: #22a85c;
+  --cb-move-good: #2f7fd4;
+  --cb-move-alt: #d4a017;
+  --cb-move-bad: #d64545;
+  --cb-chat-bubble: rgba(255, 255, 255, 0.08);
+  --cb-input-bg: #f5f7f6;
+  --cb-font: 'Inter', system-ui, 'Segoe UI', sans-serif;
+  --cb-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  font-family: var(--cb-font);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--cb-text);
+  background: var(--cb-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
